@@ -11,20 +11,12 @@ int main(void)
         printf("NG");
         return 0;
     }
-    while (1)
-    {
-        if (i > n)
-        {
-            break;
-        }
-        if (i % 2 != 0)
-        {
-            i++;
-            continue;
-        }
-        total += i;
-        i++;
-    }
+for (int i = 2; i <= n; i += 2)
+   {
+    /* code */
+    total+=i;
+   }
+   
     printf("%ld", total);
     return 0;
 }
